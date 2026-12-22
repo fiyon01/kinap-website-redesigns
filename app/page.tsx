@@ -19,9 +19,9 @@ const nav = [
 
 const schools = [
   { title: "Building & Civil Engineering", detail: "Build the places, infrastructure and communities of tomorrow.", icon: Building2, image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=85" },
-  { title: "Electrical & Electronics", detail: "Turn technical knowledge into practical solutions.", icon: Cpu, image: "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=85" },
-  { title: "Mechanical, Mechatronics & Automotive", detail: "Explore machines, mobility, manufacturing and modern systems.", icon: Wrench, image: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=85" },
-  { title: "Computing & Informatics", detail: "Develop the digital skills shaping today's world.", icon: Cpu, image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" },
+  { title: "Electrical & Electronics", detail: "Turn technical knowledge into practical solutions.", icon: Cpu, image: "https://kist.ac.ke/images/bg/Mechatronics.jpg" },
+  { title: "Mechanical, Mechatronics & Automotive", detail: "Explore machines, mobility, manufacturing and modern systems.", icon: Wrench, image: "https://www.ttnp.ac.ke/media/menu_items/gallery/1759541197_0xKT8_electrical-engineering-department.jpg" },
+  { title: "Computing & Informatics", detail: "Develop the digital skills shaping today's world.", icon: Cpu, image: "https://vincode.dukaribu.com/assets/students-learning-CafAwA0g.webp" },
   { title: "Applied Sciences", detail: "Learn through investigation, experimentation and discovery.", icon: FlaskConical, image: "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=900&q=85" },
   { title: "Business & Entrepreneurship", detail: "Build the confidence to lead, manage and create opportunity.", icon: BriefcaseBusiness, image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" },
   { title: "Hospitality, Fashion & Cosmetology", detail: "Make creativity, craft and service your professional strengths.", icon: Scissors, image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85" },
@@ -74,7 +74,7 @@ export default function Home() {
       </header>
 
       <section className="relative isolate min-h-[690px] overflow-hidden bg-[#171717] text-white lg:min-h-[760px]">
-        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=2200&q=90" alt="Students learning and collaborating on campus" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" />
+        <img src="https://kist.ac.ke/images/bg/Mechatronics.jpg" alt="Students learning and collaborating on campus" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/90 via-black/65 to-black/15" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/55 via-transparent to-black/10" />
         <div className="mx-auto flex min-h-[690px] max-w-[1440px] items-center px-5 pb-24 pt-24 sm:px-8 lg:min-h-[760px] lg:px-12">
@@ -144,7 +144,7 @@ export default function Home() {
       <section id="experience" className="scroll-mt-20 py-24 sm:py-32">
         <div className="mx-auto grid max-w-[1440px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_1.1fr] lg:gap-20 lg:px-12">
           <div><SectionLabel>Learning in action</SectionLabel><h2 className="mt-7 text-4xl font-black leading-[1.04] tracking-[-.045em] sm:text-6xl">Knowledge you can <span className="text-[#e31e2b]">put to work.</span></h2><p className="mt-7 max-w-lg text-sm leading-8 text-black/60">Technical education comes alive through practice. Discover an environment where learners develop knowledge, build confidence and strengthen their skills through practical training.</p><a href="https://kiambupoly.ac.ke/" className="mt-8 inline-flex items-center gap-3 border-b-2 border-[#e31e2b] pb-3 text-[10px] font-extrabold uppercase tracking-[.15em]">Explore campus life <ArrowRight size={15} /></a></div>
-          <div className="relative"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1400&q=90" alt="Students collaborating during a practical learning session" className="aspect-[1.25] w-full object-cover" /><div className="absolute -bottom-6 -left-3 max-w-[260px] bg-[#e31e2b] p-6 text-white sm:-left-7"><p className="text-3xl font-black">Since 1973</p><p className="mt-2 text-[9px] font-bold uppercase leading-5 tracking-[.15em] text-white/80">A legacy of technical and vocational training</p></div></div>
+          <div className="relative"><img src="https://www.giz.de/sites/default/files/styles/tablet_no_crop/public/media/pkb-image/2025-07/giz-2023-image-ausbilder-erklaert-rdax-782x521s.jpg?itok=KN7XOYb-" alt="Students collaborating during a practical learning session" className="aspect-[1.25] w-full object-cover" /><div className="absolute -bottom-6 -left-3 max-w-[260px] bg-[#e31e2b] p-6 text-white sm:-left-7"><p className="text-3xl font-black">Since 1973</p><p className="mt-2 text-[9px] font-bold uppercase leading-5 tracking-[.15em] text-white/80">A legacy of technical and vocational training</p></div></div>
         </div>
       </section>
 
