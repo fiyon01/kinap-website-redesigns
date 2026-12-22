@@ -13,9 +13,10 @@ const areas = [
   { name: "Electrical & Electronics Engineering", description: "Technical learning in electrical systems, electronics and applied engineering.", icon: Cpu },
   { name: "Mechanical, Mechatronics & Automotive Engineering", description: "Practical engineering knowledge for mechanical systems, automation and mobility.", icon: Wrench },
   { name: "Computing & Informatics", description: "Digital skills, computing concepts and information technology.", icon: Cpu },
-  { name: "Applied Sciences", description: "Scientific knowledge and practical laboratory-based learning.", icon: FlaskConical },
+  { name: "Applied Sciences, Agriculture & Environmental Studies", description: "Scientific knowledge, laboratory practice, agriculture and environmental learning.", icon: FlaskConical },
   { name: "Business, Entrepreneurship & Liberal Studies", description: "Business skills, enterprise, communication and professional development.", icon: BriefcaseBusiness },
   { name: "Hospitality, Fashion & Cosmetology", description: "Practical and creative skills for service, design and personal care industries.", icon: Scissors },
+  { name: "Baking Technology", description: "Specialist practical learning in baking, pastry production and food preparation.", icon: Scissors },
   { name: "Driving School", description: "Driver training and road-safety learning. Confirm current course availability with the institution.", icon: CarFront },
 ];
 
