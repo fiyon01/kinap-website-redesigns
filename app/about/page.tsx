@@ -44,6 +44,14 @@ export default function AboutPage() {
       </section>
 
 
+
+      <section className="bg-[#171717] px-5 py-16 text-white sm:px-8 sm:py-20 lg:px-10">
+        <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[.55fr_1fr] lg:gap-16">
+          <div><p className="text-[10px] font-extrabold uppercase tracking-[.22em] text-[#ef2634]">A message from leadership</p><p className="mt-5 text-3xl font-black leading-tight sm:text-4xl">Learning should open doors to meaningful opportunity.</p></div>
+          <div><p className="text-base leading-8 text-white/75">KINAP's leadership message emphasizes practical skills, personal development, confidence, innovation, integrity and lifelong learning. The institution aims to help learners turn their ambitions into opportunities while contributing to skills development and national progress.</p><p className="mt-7 border-t border-white/15 pt-5 text-xs font-extrabold uppercase tracking-widest">Lucy Mukiri Anampiu, HSC <span className="mt-1 block text-[10px] font-semibold tracking-normal text-white/45">Chief Principal, Kiambu National Polytechnic</span></p></div>
+        </div>
+      </section>
+      <section className="bg-[#f5f4f2] px-5 py-7 sm:px-8 lg:px-10"><div className="mx-auto flex max-w-7xl flex-wrap gap-3 sm:gap-5">{["Established 1973","TVETA accredited","Public TVET institution","Equal opportunity training"].map(item=><span key={item} className="border border-black/10 bg-white px-4 py-3 text-[9px] font-extrabold uppercase tracking-widest text-black/65">{item}</span>)}</div></section>
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-10">
         <div className="grid gap-5 lg:grid-cols-2">
           <article className="bg-[#171717] p-7 text-white sm:p-10"><p className="text-[10px] font-extrabold uppercase tracking-[.2em] text-[#ef2634]">Our vision</p><h2 className="mt-5 text-3xl font-black leading-tight tracking-tight sm:text-4xl">A premier Polytechnic in technical training, research and innovation for global impact.</h2></article>
