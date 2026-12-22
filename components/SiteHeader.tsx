@@ -9,6 +9,7 @@ const links = [
   { label: "About", href: "/about" },
   { label: "Departments", href: "/departments" },
   { label: "Courses", href: "/courses" },
+  { label: "Resources", href: "/resources" },
   { label: "Admissions", href: "/admissions" },
 ];
 
