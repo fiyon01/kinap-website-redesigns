@@ -11,9 +11,10 @@ import SplashScreen from "@/components/SplashScreen";
 import TypewriterText from "@/components/TypewriterText";
 
 const nav = [
-  { label: "About", href: "#about" },
-  { label: "Schools & courses", href: "#schools" },
-  { label: "Admissions", href: "#admissions" },
+  { label: "About", href: "/about" },
+  { label: "Departments", href: "/departments" },
+  { label: "Schools & courses", href: "/courses" },
+  { label: "Admissions", href: "/admissions" },
   { label: "Campus life", href: "#experience" },
   { label: "News", href: "#news" },
 ];
