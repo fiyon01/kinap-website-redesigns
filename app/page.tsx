@@ -29,7 +29,7 @@ const schools = [
 ];
 
 const quickLinks = [
-  { icon: FileText, title: "Apply online", text: "Start your application journey.", href: "https://admissions.kiambupoly.ac.ke/" },
+  { icon: FileText, title: "Apply online", text: "Start your application journey.", href: "/apply" },
   { icon: BookOpen, title: "Explore courses", text: "Find a programme that fits your goals.", href: "https://kiambupoly.ac.ke/courses.php" },
   { icon: CreditCard, title: "Fees & payments", text: "Get the latest fee information.", href: "https://kiambupoly.ac.ke/" },
   { icon: GraduationCap, title: "Student portal", text: "Access your student services.", href: "https://portal.kiambupoly.ac.ke/" },
@@ -66,7 +66,7 @@ export default function Home() {
             <a href="#portals" className="nav-link">Portals <ExternalLink size={11} /></a>
           </nav>
           <div className="hidden items-center gap-3 xl:flex">
-            <a href="/admissions" className="inline-flex items-center gap-2 bg-[#e31e2b] px-5 py-3 text-[10px] font-extrabold uppercase tracking-[.13em] text-white transition hover:bg-black">Apply now <ArrowUpRight size={14} /></a>
+            <a href="/apply" className="inline-flex items-center gap-2 bg-[#e31e2b] px-5 py-3 text-[10px] font-extrabold uppercase tracking-[.13em] text-white transition hover:bg-black">Apply now <ArrowUpRight size={14} /></a>
           </div>
           <button onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation" className="grid h-11 w-11 place-items-center border border-black/10 xl:hidden">{menuOpen ? <X /> : <Menu />}</button>
         </div>
