@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import { ArrowUpRight, BookOpen, BriefcaseBusiness, Building2, CircleHelp, CreditCard, FileDown, GraduationCap, HeartHandshake, Library, Mail, MapPin, Phone, ShieldCheck, Users } from "lucide-react";
 
