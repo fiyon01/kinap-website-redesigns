@@ -6,7 +6,9 @@ A premium, responsive website redesign concept for Kiambu National Polytechnic (
 
 ## What's included
 
-- **Homepage:** KINAP-branded landing page, responsive navigation, institutional overview, schools and training areas, admissions pathways, campus experience, news and FAQs.
+- **Homepage:** KINAP-branded landing page, animated typewriter hero headline, responsive navigation, institutional overview, schools and training areas, admissions pathways, campus experience, news and FAQs.
+- **About KINAP:** A dedicated institutional story page covering the history, purpose and learning philosophy.
+- **Departments:** A responsive visual directory of broad academic and technical training areas. These groupings are clearly identified as a discovery overview, not a verified organisational directory.
 - **Schools & courses:** Programme-area discovery page with clear guidance to confirm exact course availability and entry requirements using the official catalogue.
 - **Admissions:** A clear admissions journey and links to official institutional channels.
 - **Application experience:** A four-step frontend form concept for personal details, academic profile, document selection and final review. It validates the demo inputs in the browser; the final action takes applicants to the official KINAP application portal.
