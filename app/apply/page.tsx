@@ -76,6 +76,9 @@ export default function ApplyPage() {
     if(step===1) {
       const required=["kcseYear","school","meanGrade","courseLevel","course","intake","referral"];
       if(required.some(key=>!data[key]?.trim())) issues.push("Complete all required academic and programme details.");
+      const selectedCourseLevel=data.course.match(/Level ([3-6])/i);
+      if(selectedCourseLevel&&data.courseLevel!=="CBET Level "+selectedCourseLevel[1]) issues.push("The selected course and course level do not match. Check the programme name and select its matching CBET level.");
+      if(data.course.startsWith("Diploma in")&&data.courseLevel!=="Diploma") issues.push("Select Diploma as the course level for this programme.");
       if(data.kcseYear==="Not applicable"&&data.meanGrade!=="Other / not applicable") issues.push("If KCSE does not apply, select 'Other / not applicable' for the mean grade.");
     }
     if(step===2) {
