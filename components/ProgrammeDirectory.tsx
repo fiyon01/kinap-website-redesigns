@@ -17,7 +17,7 @@ export default function ProgrammeDirectory() {
   return <section className="mt-20 border-t border-black/10 pt-14">
     <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
       <div><p className="text-[10px] font-extrabold uppercase tracking-[.22em] text-[#e31e2b]">Programme catalogue</p><h2 className="mt-5 text-3xl font-black tracking-[-.05em] sm:text-5xl">Explore the full range of <span className="text-[#e31e2b]">programmes.</span></h2><p className="mt-4 max-w-2xl text-xs leading-7 text-black/55">A searchable directory assembled from the current official KINAP course listing. Programme availability, entry requirements, exam body and intake can change; confirm the details on the official catalogue before applying.</p></div>
-      <span className="shrink-0 text-xs font-bold text-black/45">{programmes.length} listed programmes</span>
+      <span className="shrink-0 text-xs font-bold text-black/45">{programmes.length} directory entries</span>
     </div>
     <div className="mt-8 grid gap-3 md:grid-cols-[minmax(0,1fr)_220px]">
       <label className="relative block"><span className="sr-only">Search programmes</span><Search size={17} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-black/35"/><input type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search by course name…" className="w-full border border-black/10 bg-white py-4 pl-11 pr-4 text-sm outline-none transition focus:border-[#e31e2b] focus:ring-4 focus:ring-[#e31e2b]/10"/></label>
