@@ -1,17 +1,1 @@
-export default function Loading() {
-  return (
-    <main aria-label="Loading page" className="min-h-screen bg-white">
-      <div className="h-1 w-full overflow-hidden bg-[#f4e5e6]">
-        <div className="h-full w-1/3 animate-pulse bg-[#e31e2b]" />
-      </div>
-      <div className="mx-auto max-w-6xl animate-pulse px-5 py-16">
-        <div className="h-3 w-28 bg-[#eeeae6]" />
-        <div className="mt-8 h-12 max-w-xl bg-[#eeeae6]" />
-        <div className="mt-4 h-4 max-w-md bg-[#f3f1ef]" />
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {[0,1,2,3,4,5].map((item) => <div key={item} className="h-52 border border-[#eeeae6] p-6"><div className="h-10 w-10 bg-[#f3f1ef]"/><div className="mt-8 h-4 w-2/3 bg-[#eeeae6]"/><div className="mt-4 h-3 w-full bg-[#f3f1ef]"/><div className="mt-2 h-3 w-4/5 bg-[#f3f1ef]"/></div>)}
-        </div>
-      </div>
-    </main>
-  );
-}
+export default function Loading(){return <main aria-label="Loading Kiambu National Polytechnic" className="relative grid min-h-[100svh] place-items-center overflow-hidden bg-[#171717] px-6 text-white"><div className="absolute inset-x-0 top-0 h-px bg-white/10"><div className="h-full w-1/3 animate-[loadingbar_1.2s_ease-in-out_infinite] bg-[#e31e2b]"/></div><div className="flex w-full max-w-sm flex-col items-center text-center"><div className="border border-white/15 bg-white px-5 py-4 shadow-2xl"><img src="https://kiambupoly.ac.ke/images/logo-wide.png" alt="Kiambu National Polytechnic" className="h-12 w-auto max-w-[min(68vw,270px)] object-contain sm:h-14"/></div><p className="mt-7 text-[9px] font-extrabold uppercase tracking-[.28em] text-white/50">Skills for self-reliance · Since 1973</p><div className="mt-8 flex items-center gap-3"><span className="h-2 w-2 animate-pulse rounded-full bg-[#e31e2b]"/><span className="text-[10px] font-semibold uppercase tracking-[.18em] text-white/65">Preparing your experience</span></div><div className="mt-6 h-1 w-48 overflow-hidden rounded-full bg-white/10"><div className="h-full w-1/2 animate-pulse rounded-full bg-[#e31e2b]"/></div></div><style>{`@keyframes loadingbar{0%{transform:translateX(-110%)}100%{transform:translateX(310%)}}`}</style></main>}
