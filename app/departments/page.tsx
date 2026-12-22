@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Building2, BriefcaseBusiness, CarFront, Cpu, FlaskConical, Scissors, Wrench } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Building2, BriefcaseBusiness, CarFront, Cpu, FlaskConical, Scissors, Wrench } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Departments & Schools | Kiambu National Polytechnic",
