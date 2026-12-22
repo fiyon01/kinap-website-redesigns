@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SiteHeader from "@/components/SiteHeader";
 import { ArrowLeft, ArrowUpRight, BookOpen, Building2, BriefcaseBusiness, Cpu, FlaskConical, Scissors, Wrench, CarFront } from "lucide-react";
 
 export const metadata: Metadata = {
