@@ -1,21 +1,29 @@
 # Kiambu National Polytechnic — Website Redesign Concept
 
-A premium, responsive homepage redesign concept for Kiambu National Polytechnic (KINAP), built with Next.js 15, TypeScript, Tailwind CSS and Framer Motion.
+A premium, responsive website redesign concept for Kiambu National Polytechnic (KINAP), built with Next.js 15, React 19, TypeScript and Tailwind CSS.
 
-> **Concept project:** This is an independent redesign proposal, not the official KINAP website. Institutional facts and links are drawn from publicly available KINAP information. Final copy, photography, social links and portal destinations should be reviewed and approved by the institution before production use.
+> **Independent concept:** This repository is a frontend demonstration and redesign proposal. It is not the official KINAP website and is not connected to KINAP's production systems. No application data or uploaded documents are submitted, saved or transmitted by the redesigned application form.
+
+## What's included
+
+- **Homepage:** KINAP-branded landing page, responsive navigation, institutional overview, schools and training areas, admissions pathways, campus experience, news and FAQs.
+- **Schools & courses:** Programme-area discovery page with clear guidance to confirm exact course availability and entry requirements using the official catalogue.
+- **Admissions:** A clear admissions journey and links to official institutional channels.
+- **Application experience:** A four-step frontend form concept for personal details, academic profile, document selection and final review. It validates the demo inputs in the browser; the final action takes applicants to the official KINAP application portal.
+- **Branded splash screen:** Short logo-led introduction with reduced-motion support.
+- **Loading and not-found states:** Custom loading skeleton and branded 404 page.
+- **Responsive design:** Layouts and controls designed for mobile, tablet and desktop.
 
 ## Design direction
 
-- KINAP's red, black and white identity, with restrained neutral surfaces.
-- Responsive navigation and a short animated splash screen using the institution's published logo.
-- Admissions-first journeys and quick access to student services.
-- Programme discovery organised around the institution's published academic schools.
-- Clear sections for institutional history, practical learning, news, digital services and FAQs.
-- Mobile-first layouts, accessible controls and reduced-motion support.
+- KINAP's red, black and white identity with restrained neutral surfaces.
+- Clear, admissions-first user journeys.
+- Authentic technical and vocational education imagery direction.
+- Strong typography, purposeful spacing and accessible interactive controls.
 
 ## Tech stack
 
-- Next.js 15 (App Router)
+- Next.js 15 App Router
 - React 19
 - TypeScript
 - Tailwind CSS 3
@@ -38,14 +46,30 @@ npm run build
 npm start
 ```
 
+A GitHub Actions workflow runs the production build on pushes to the repository.
+
+## Backend is intentionally deferred
+
+The current scope is the public-facing frontend. The following are not implemented yet:
+
+- Application API, database persistence and document storage.
+- Applicant accounts, authentication and application tracking.
+- Admin dashboard, application review and status updates.
+- CMS for news, notices, courses and intake information.
+- Payment initiation, reconciliation or verification.
+- Email/SMS notifications and admission-letter generation.
+
+These should be designed with KINAP's ICT and admissions teams before implementation. The live official application portal remains the destination for real applications in this concept.
+
 ## Before production
 
-1. Replace externally hosted concept photography with approved, locally stored KINAP photography.
-2. Confirm the current logo asset and official brand specifications.
-3. Verify every admissions, course, portal, social and payment destination with KINAP ICT.
-4. Replace concept news and FAQ content with CMS-managed official information.
-5. Review keyboard navigation, screen-reader labels, image alternatives and mobile layouts.
-6. Obtain written approval to use institutional branding and publish the site.
+1. Obtain institutional approval for the design, logo and photography.
+2. Replace concept photography with approved, locally stored KINAP images.
+3. Confirm programme names, levels, fees, intakes and entry requirements.
+4. Verify all portal, contact, social and payment links with KINAP.
+5. Connect approved backend services and define privacy, security, retention and access policies.
+6. Replace concept news and FAQs with institution-managed content.
+7. Complete accessibility, mobile, performance and security testing.
 
 ## Repository
 
