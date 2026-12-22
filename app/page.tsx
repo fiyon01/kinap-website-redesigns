@@ -151,6 +151,15 @@ export default function Home() {
         </div>
       </section>
 
+
+      <section id="facilities" className="scroll-mt-20 bg-white py-20 sm:py-24">
+        <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+          <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end"><div><SectionLabel>Campus resources</SectionLabel><h2 className="mt-6 max-w-2xl text-4xl font-black tracking-[-.04em] sm:text-5xl">The support behind <span className="text-[#e31e2b]">every learner.</span></h2></div><p className="max-w-md text-xs leading-6 text-black/55">Learning is supported by facilities, student services and guidance throughout the training journey.</p></div>
+          <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">{[{t:"Training rooms",d:"Spaces for teaching, demonstrations and collaborative learning."},{t:"Practical laboratories",d:"Hands-on learning environments for technical and applied subjects."},{t:"Library & learning resources",d:"Access to reading, research and digital learning support."},{t:"Internet connectivity",d:"Connectivity that supports research and digital learning."},{t:"Gym & sports",d:"Physical activity and co-curricular student life."},{t:"Cafeteria",d:"On-campus food services for learners and staff."},{t:"Guidance & counselling",d:"Wellbeing, mentorship and student support."},{t:"Industrial attachment",d:"Workplace exposure and experience connected to training."}].map((item,i)=><article key={item.t} className="border border-black/10 p-5 transition hover:border-[#e31e2b] sm:p-6"><span className="text-[9px] font-extrabold uppercase tracking-[.18em] text-[#e31e2b]">0{i+1} / Student experience</span><h3 className="mt-4 text-sm font-extrabold">{item.t}</h3><p className="mt-2 text-xs leading-6 text-black/55">{item.d}</p></article>)}</div>
+          <p className="mt-5 text-[10px] leading-5 text-black/40">Facility and service descriptions reflect information published by KINAP. Confirm current availability and access arrangements with the institution.</p>
+        </div>
+      </section>
+
       <section id="portals" className="scroll-mt-20 bg-[#f5f4f2] py-20 sm:py-24">
         <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end"><div><SectionLabel>Digital services</SectionLabel><h2 className="mt-6 text-4xl font-black tracking-[-.04em] sm:text-5xl">Everything you need, <span className="text-[#e31e2b]">within reach.</span></h2></div><p className="max-w-sm text-xs leading-6 text-black/55">Quick access to key student, staff and institutional services.</p></div>
