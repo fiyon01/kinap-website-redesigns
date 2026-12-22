@@ -1,24 +1,14 @@
 "use client";
 
 import { useState } from "react";
+import SiteHeader from "@/components/SiteHeader";
 import {
   ArrowRight, ArrowUpRight, Menu, X, Wrench, Cpu, BriefcaseBusiness,
   FlaskConical, Building2, CarFront, Utensils, Scissors, GraduationCap,
   BookOpen, FileText, CreditCard, ChevronDown, MapPin, Phone, Mail,
   Instagram, Facebook, Youtube, ExternalLink, Play, CheckCircle2
 } from "lucide-react";
-import SplashScreen from "@/components/SplashScreen";
 import TypewriterText from "@/components/TypewriterText";
-
-const nav = [
-  { label: "About", href: "/about" },
-  { label: "Departments", href: "/departments" },
-  { label: "Schools & courses", href: "/courses" },
-  { label: "Resources", href: "/resources" },
-  { label: "Admissions", href: "/admissions" },
-  { label: "Campus life", href: "#experience" },
-  { label: "News", href: "#news" },
-];
 
 const schools = [
   { title: "Building & Civil Engineering", detail: "Build the places, infrastructure and communities of tomorrow.", icon: Building2, image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=85" },
@@ -43,12 +33,10 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
 }
 
 export default function Home() {
-  const [menuOpen, setMenuOpen] = useState(false);
   const [faqOpen, setFaqOpen] = useState<number | null>(0);
 
   return (
     <main className="overflow-hidden bg-white text-[#171717]">
-      <SplashScreen />
       <div className="bg-[#171717] text-white">
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-2 px-5 py-2.5 text-[10px] sm:px-8 lg:px-12">
           <span className="text-white/70">Kiambu, Kenya · Skills for Self Reliance since 1973</span>
@@ -59,22 +47,8 @@ export default function Home() {
         </div>
       </div>
 
-      <header className="sticky top-0 z-50 border-b border-black/5 bg-white/95 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-3 sm:px-8 lg:px-12">
-          <a href="#" aria-label="Kiambu National Polytechnic home" className="flex shrink-0 items-center">
-            <img src="https://kiambupoly.ac.ke/images/logo-wide.png" alt="The Kiambu National Polytechnic" className="h-12 w-auto max-w-[245px] object-contain sm:h-[58px] sm:max-w-[330px]" />
-          </a>
-          <nav className="hidden items-center gap-7 xl:flex">
-            {nav.map((item) => <a key={item.href} href={item.href} className="nav-link">{item.label}</a>)}
-            <a href="#portals" className="nav-link">Portals <ExternalLink size={11} /></a>
-          </nav>
-          <div className="hidden items-center gap-3 xl:flex">
-            <a href="/apply" className="inline-flex items-center gap-2 bg-[#e31e2b] px-5 py-3 text-[10px] font-extrabold uppercase tracking-[.13em] text-white transition hover:bg-black">Apply now <ArrowUpRight size={14} /></a>
-          </div>
-          <button onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation" className="grid h-11 w-11 place-items-center border border-black/10 xl:hidden">{menuOpen ? <X /> : <Menu />}</button>
-        </div>
-        {menuOpen && <nav className="border-t border-black/10 bg-white px-5 py-4 xl:hidden">{nav.map((item) => <a onClick={() => setMenuOpen(false)} key={item.href} href={item.href} className="block border-b border-black/5 py-4 text-sm font-semibold">{item.label}</a>)}<a href="#portals" className="block py-4 text-sm font-semibold">Portals</a><a href="/admissions" className="mt-2 block bg-[#e31e2b] px-5 py-4 text-center text-xs font-bold uppercase tracking-widest text-white">Apply now</a></nav>}
-      </header>
+      <SiteHeader />
+
 
       <section className="relative isolate min-h-[690px] overflow-hidden bg-[#171717] text-white lg:min-h-[760px]">
         <img src="https://kist.ac.ke/images/bg/Mechatronics.jpg" alt="Students learning and collaborating on campus" className="absolute inset-0 -z-20 h-full w-full object-cover object-center" />
@@ -114,8 +88,8 @@ export default function Home() {
             <p className="text-xl font-medium leading-9 text-[#303030]">Established in 1973, Kiambu National Polytechnic has a long-standing commitment to technical and vocational education and training.</p>
             <p className="mt-6 text-sm leading-8 text-black/60">Formerly known as Kiambu Institute of Science and Technology (KIST), KINAP provides training across Diploma, Craft and Artisan levels. Its focus is on developing a competent, market-responsive and entrepreneurial workforce through quality technical and vocational training.</p>
             <div className="mt-9 flex flex-wrap items-center gap-7">
-              <a href="https://kiambupoly.ac.ke/about" className="inline-flex items-center gap-3 border-b-2 border-[#e31e2b] pb-3 text-[10px] font-extrabold uppercase tracking-[.15em]">Discover our story <ArrowRight size={15} /></a>
-              <a href="https://kiambupoly.ac.ke/mcv" className="inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.15em] text-black/55 transition hover:text-[#e31e2b]">Mission, vision & values <ArrowUpRight size={15} /></a>
+              <a href="/about" className="inline-flex items-center gap-3 border-b-2 border-[#e31e2b] pb-3 text-[10px] font-extrabold uppercase tracking-[.15em]">Discover our story <ArrowRight size={15} /></a>
+              <a href="/about" className="inline-flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[.15em] text-black/55 transition hover:text-[#e31e2b]">Mission, vision & values <ArrowUpRight size={15} /></a>
             </div>
           </div>
         </div>
@@ -146,7 +120,7 @@ export default function Home() {
 
       <section id="experience" className="scroll-mt-20 py-24 sm:py-32">
         <div className="mx-auto grid max-w-[1440px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_1.1fr] lg:gap-20 lg:px-12">
-          <div><SectionLabel>Learning in action</SectionLabel><h2 className="mt-7 text-4xl font-black leading-[1.04] tracking-[-.045em] sm:text-6xl">Knowledge you can <span className="text-[#e31e2b]">put to work.</span></h2><p className="mt-7 max-w-lg text-sm leading-8 text-black/60">Technical education comes alive through practice. Discover an environment where learners develop knowledge, build confidence and strengthen their skills through practical training.</p><a href="https://kiambupoly.ac.ke/" className="mt-8 inline-flex items-center gap-3 border-b-2 border-[#e31e2b] pb-3 text-[10px] font-extrabold uppercase tracking-[.15em]">Explore campus life <ArrowRight size={15} /></a></div>
+          <div><SectionLabel>Learning in action</SectionLabel><h2 className="mt-7 text-4xl font-black leading-[1.04] tracking-[-.045em] sm:text-6xl">Knowledge you can <span className="text-[#e31e2b]">put to work.</span></h2><p className="mt-7 max-w-lg text-sm leading-8 text-black/60">Technical education comes alive through practice. Discover an environment where learners develop knowledge, build confidence and strengthen their skills through practical training.</p><a href="/resources" className="mt-8 inline-flex items-center gap-3 border-b-2 border-[#e31e2b] pb-3 text-[10px] font-extrabold uppercase tracking-[.15em]">Explore campus life <ArrowRight size={15} /></a></div>
           <div className="relative"><img src="https://www.giz.de/sites/default/files/styles/tablet_no_crop/public/media/pkb-image/2025-07/giz-2023-image-ausbilder-erklaert-rdax-782x521s.jpg?itok=KN7XOYb-" alt="Students collaborating during a practical learning session" className="aspect-[1.25] w-full object-cover" /><div className="absolute -bottom-6 -left-3 max-w-[260px] bg-[#e31e2b] p-6 text-white sm:-left-7"><p className="text-3xl font-black">Since 1973</p><p className="mt-2 text-[9px] font-bold uppercase leading-5 tracking-[.15em] text-white/80">A legacy of technical and vocational training</p></div></div>
         </div>
       </section>
@@ -171,7 +145,7 @@ export default function Home() {
 
       <section id="news" className="scroll-mt-20 py-24 sm:py-28">
         <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
-          <div className="flex flex-wrap items-end justify-between gap-6"><div><SectionLabel>Stay informed</SectionLabel><h2 className="mt-6 text-4xl font-black tracking-[-.04em] sm:text-5xl">News & <span className="text-[#e31e2b]">announcements.</span></h2></div><a href="https://kiambupoly.ac.ke/" className="inline-flex items-center gap-3 border-b-2 border-[#e31e2b] pb-3 text-[10px] font-extrabold uppercase tracking-[.15em]">Visit news centre <ArrowUpRight size={15} /></a></div>
+          <div className="flex flex-wrap items-end justify-between gap-6"><div><SectionLabel>Stay informed</SectionLabel><h2 className="mt-6 text-4xl font-black tracking-[-.04em] sm:text-5xl">News & <span className="text-[#e31e2b]">announcements.</span></h2></div><a href="/resources" className="inline-flex items-center gap-3 border-b-2 border-[#e31e2b] pb-3 text-[10px] font-extrabold uppercase tracking-[.15em]">Visit news centre <ArrowUpRight size={15} /></a></div>
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             {[{tag:"January 2027 intake",title:"Explore programmes for the next intake",desc:"Discover available programmes and contact the Admissions Office for current application guidance.",href:"https://kiambupoly.ac.ke/courses"},{tag:"Jobs & opportunities · December 2026",title:"Current vacancies and career opportunities",desc:"View the institution's latest published job advertisement and official vacancy documents.",href:"https://kiambupoly.ac.ke/career"},{tag:"Downloads & student resources",title:"Brochures, fee structures and student guides",desc:"Access published admission documents, the 2026 brochure, fee information and portal guides.",href:"https://kiambupoly.ac.ke/downloads"}].map((item) => <a key={item.tag} href={item.href} className="group border-t-2 border-black/10 py-7 transition hover:border-[#e31e2b]"><span className="text-[9px] font-extrabold uppercase tracking-[.18em] text-[#e31e2b]">{item.tag}</span><h3 className="mt-5 max-w-sm text-2xl font-extrabold leading-tight">{item.title}</h3><p className="mt-4 text-xs leading-6 text-black/55">{item.desc}</p><span className="mt-7 inline-flex items-center gap-3 text-[9px] font-extrabold uppercase tracking-[.15em]">Explore <ArrowRight size={14} className="text-[#e31e2b] transition group-hover:translate-x-1" /></span></a>)}
           </div>
