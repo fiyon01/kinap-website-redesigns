@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SiteHeader from "@/components/SiteHeader";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Building2, BriefcaseBusiness, CarFront, Cpu, FlaskConical, Scissors, Wrench } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -21,13 +22,7 @@ const departments = [
 export default function DepartmentsPage() {
   return (
     <main className="min-h-screen overflow-hidden bg-white text-[#171717]">
-      <header className="sticky top-0 z-40 border-b border-black/10 bg-white/95 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-10">
-          <Link href="/" aria-label="KINAP homepage" className="flex min-w-0 items-center"><img src="https://kiambupoly.ac.ke/images/logo-wide.png" alt="Kiambu National Polytechnic" className="h-10 w-auto max-w-[min(58vw,250px)] object-contain sm:h-12"/></Link>
-          <nav className="hidden items-center gap-6 lg:flex"><Link href="/about" className="text-xs font-bold text-black/65 hover:text-[#e31e2b]">About</Link><Link href="/departments" className="text-xs font-bold text-[#e31e2b]">Departments</Link><Link href="/courses" className="text-xs font-bold text-black/65 hover:text-[#e31e2b]">Courses</Link><Link href="/admissions" className="text-xs font-bold text-black/65 hover:text-[#e31e2b]">Admissions</Link></nav>
-          <Link href="/admissions" className="shrink-0 bg-[#e31e2b] px-3 py-3 text-[9px] font-extrabold uppercase tracking-wider text-white sm:px-5 sm:text-[10px]">Apply now <ArrowUpRight className="ml-1 inline" size={13}/></Link>
-        </div>
-      </header>
+      <SiteHeader />
       <section className="relative isolate overflow-hidden bg-[#171717] text-white"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=2000&q=85" alt="Students working together during training" className="absolute inset-0 -z-20 h-full w-full object-cover"/><div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/90 via-black/75 to-black/30"/><div className="mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-32 lg:px-10 lg:py-36"><p className="text-[10px] font-extrabold uppercase tracking-[.24em] text-[#ef2634]">Discover your pathway</p><h1 className="mt-7 max-w-4xl text-5xl font-black leading-[.98] tracking-[-.06em] sm:text-7xl lg:text-8xl">Explore our <span className="text-[#ef2634]">departments.</span></h1><p className="mt-7 max-w-2xl text-sm leading-8 text-white/70 sm:text-base">Explore the broad academic and technical training areas featured in this website concept. Each area connects learners with practical skills and possible career pathways.</p><Link href="/courses" className="mt-9 inline-flex items-center gap-3 bg-[#e31e2b] px-6 py-4 text-[10px] font-extrabold uppercase tracking-widest hover:bg-white hover:text-black">Browse courses <ArrowRight size={15}/></Link></div></section>
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24 lg:px-10">
         <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end"><div><p className="text-[10px] font-extrabold uppercase tracking-[.22em] text-[#e31e2b]">Academic & technical areas</p><h2 className="mt-5 max-w-2xl text-3xl font-black tracking-[-.05em] sm:text-5xl">Find the discipline that <span className="text-[#e31e2b]">inspires you.</span></h2></div><p className="max-w-md text-xs leading-6 text-black/55">The groupings below are an overview for discovery, not a verified organisational directory. Confirm current departments and programmes with KINAP.</p></div>
