@@ -43,6 +43,14 @@ export default function AboutPage() {
         </div>
       </section>
 
+
+      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-10">
+        <div className="grid gap-5 lg:grid-cols-2">
+          <article className="bg-[#171717] p-7 text-white sm:p-10"><p className="text-[10px] font-extrabold uppercase tracking-[.2em] text-[#ef2634]">Our vision</p><h2 className="mt-5 text-3xl font-black leading-tight tracking-tight sm:text-4xl">A premier Polytechnic in technical training, research and innovation for global impact.</h2></article>
+          <article className="bg-[#f5f4f2] p-7 sm:p-10"><p className="text-[10px] font-extrabold uppercase tracking-[.2em] text-[#e31e2b]">Our mission</p><h2 className="mt-5 text-3xl font-black leading-tight tracking-tight sm:text-4xl">To develop a competent, market-responsive and entrepreneurial workforce through quality technical and vocational training.</h2></article>
+        </div>
+        <div className="mt-12"><p className="text-[10px] font-extrabold uppercase tracking-[.22em] text-[#e31e2b]">Our core values</p><div className="mt-5 flex flex-wrap gap-2">{["Integrity","Equity","Partnerships","Quality","Customer centricity","Accountability","Gender sensitivity","Inclusion","Creativity"].map(value=><span key={value} className="border border-black/10 bg-white px-4 py-3 text-xs font-bold">{value}</span>)}</div><p className="mt-4 max-w-3xl text-xs leading-6 text-black/50">The current institutional website and published materials use slightly different wording across older pages. This presentation brings together values named in the current institutional profile and brochure; confirm final approved wording with KINAP before launch.</p></div>
+      </section>
       <section className="bg-[#f5f4f2] px-5 py-20 sm:px-8 sm:py-24 lg:px-10">
         <div className="mx-auto max-w-7xl">
           <p className="text-[10px] font-extrabold uppercase tracking-[.22em] text-[#e31e2b]">What guides the experience</p>
