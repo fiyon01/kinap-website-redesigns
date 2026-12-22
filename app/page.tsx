@@ -14,6 +14,7 @@ const nav = [
   { label: "About", href: "/about" },
   { label: "Departments", href: "/departments" },
   { label: "Schools & courses", href: "/courses" },
+  { label: "Resources", href: "/resources" },
   { label: "Admissions", href: "/admissions" },
   { label: "Campus life", href: "#experience" },
   { label: "News", href: "#news" },
