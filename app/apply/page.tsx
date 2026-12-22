@@ -2,6 +2,7 @@
 
 import { useMemo, useState, type ChangeEvent, type ReactNode } from "react";
 import Link from "next/link";
+import SiteHeader from "@/components/SiteHeader";
 import { programmes } from "@/lib/programmes";
 import { ArrowLeft, ArrowRight, ArrowUpRight, Check, CheckCircle2, ChevronDown, CircleHelp, FileCheck2, FileText, GraduationCap, LoaderCircle, LockKeyhole, ShieldCheck, UploadCloud, UserRound, UsersRound, AlertCircle } from "lucide-react";
 
