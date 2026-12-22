@@ -1,6 +1,6 @@
 # Kiambu National Polytechnic — Website Redesign Concept
 
-A premium, responsive website redesign concept for Kiambu National Polytechnic (KINAP), built with Next.js 15, React 19, TypeScript and Tailwind CSS.
+A premium, responsive website redesign concept for Kiambu National Polytechnic (KINAP), built with Next.js 16.5.3, React 19.3.1, TypeScript and Tailwind CSS.
 
 > **Independent concept:** This repository is a frontend demonstration and redesign proposal. It is not the official KINAP website and is not connected to KINAP's production systems. No application data or uploaded documents are submitted, saved or transmitted by the redesigned application form.
 
