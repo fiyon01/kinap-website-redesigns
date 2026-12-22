@@ -63,7 +63,7 @@ export default function Home() {
             <h1 aria-label="Make skills. Build your future." className="max-w-4xl text-[clamp(3.5rem,8vw,7.5rem)] font-black leading-[.91] tracking-[-.065em]">Make skills<br />your <span className="text-[#ef2634]"><TypewriterText /></span></h1>
             <p className="mt-8 max-w-xl text-base leading-8 text-white/75 sm:text-lg">Build practical, industry-relevant skills. Discover your potential. Prepare for the opportunities ahead at Kiambu National Polytechnic.</p>
             <div className="mt-10 flex flex-wrap gap-3">
-              <a href="/admissions" className="inline-flex items-center gap-4 bg-[#e31e2b] px-7 py-4 text-[10px] font-extrabold uppercase tracking-[.15em] transition hover:bg-white hover:text-black">Start your application <ArrowUpRight size={16} /></a>
+              <a href="/apply" className="inline-flex items-center gap-4 bg-[#e31e2b] px-7 py-4 text-[10px] font-extrabold uppercase tracking-[.15em] transition hover:bg-white hover:text-black">Start your application <ArrowUpRight size={16} /></a>
               <a href="#schools" className="inline-flex items-center gap-4 border border-white/50 px-7 py-4 text-[10px] font-extrabold uppercase tracking-[.15em] transition hover:border-white hover:bg-white hover:text-black">Explore programmes <ArrowRight size={16} /></a>
             </div>
             <div className="mt-16 flex flex-wrap gap-x-9 gap-y-3 border-t border-white/25 pt-6 text-[9px] font-bold uppercase tracking-[.18em] text-white/60">
