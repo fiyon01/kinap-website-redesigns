@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const phrases = ["superpower.", "your future.", "new possibilities.", "real-world impact."];
+const phrases = ["superpower.", "future.", "potential.", "impact."];
 
 export default function TypewriterText() {
   const [phraseIndex, setPhraseIndex] = useState(0);
