@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SiteHeader from "@/components/SiteHeader";
 import { ArrowLeft, ArrowRight, ArrowUpRight, BookOpen, Building2, GraduationCap, Lightbulb, Target, Users } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -16,20 +17,7 @@ const values = [
 export default function AboutPage() {
   return (
     <main className="min-h-screen overflow-hidden bg-white text-[#171717]">
-      <header className="sticky top-0 z-40 border-b border-black/10 bg-white/95 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-10">
-          <Link href="/" aria-label="KINAP homepage" className="flex min-w-0 items-center gap-3">
-            <img src="https://kiambupoly.ac.ke/images/logo-wide.png" alt="Kiambu National Polytechnic" className="h-10 w-auto max-w-[min(58vw,250px)] object-contain sm:h-12"/>
-          </Link>
-          <nav className="hidden items-center gap-6 lg:flex">
-            <Link href="/about" className="text-xs font-bold text-[#e31e2b]">About</Link>
-            <Link href="/departments" className="text-xs font-bold text-black/65 hover:text-[#e31e2b]">Departments</Link>
-            <Link href="/courses" className="text-xs font-bold text-black/65 hover:text-[#e31e2b]">Courses</Link>
-            <Link href="/admissions" className="text-xs font-bold text-black/65 hover:text-[#e31e2b]">Admissions</Link>
-          </nav>
-          <Link href="/admissions" className="shrink-0 bg-[#e31e2b] px-3 py-3 text-[9px] font-extrabold uppercase tracking-wider text-white sm:px-5 sm:text-[10px]">Apply now <ArrowUpRight className="ml-1 inline" size={13}/></Link>
-        </div>
-      </header>
+      <SiteHeader />
 
       <section className="relative isolate overflow-hidden bg-[#171717] text-white">
         <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=2000&q=85" alt="Students celebrating an academic milestone" className="absolute inset-0 -z-20 h-full w-full object-cover object-center"/>
