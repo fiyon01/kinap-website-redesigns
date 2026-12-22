@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
-import { ArrowLeft, ArrowRight, ArrowUpRight, BookOpen, Building2, GraduationCap, Lightbulb, Target, Users } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, Building2, GraduationCap, Lightbulb, Target, Users } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About KINAP | Kiambu National Polytechnic",
