@@ -15,7 +15,7 @@ button{cursor:pointer}
 .section-label{display:flex;align-items:center;gap:12px;color:#777;font-size:9px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
 .section-label::before{display:inline-block;width:28px;height:2px;background:#e31e2b;content:""}
 img{display:block}
-a[class*="bg-"],button[class*="bg-"]{border-radius:10px}
+a[class*="bg-"],button[class*="bg-"]{border-radius:10px}a[class*="border"]:not([class*="border-b"]),button[class*="border"]:not([class*="border-b"]){border-radius:10px}button[aria-label="Close navigation overlay"]{border-radius:0}
 .scroll-reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .scroll-reveal.scroll-reveal-visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.scroll-reveal{opacity:1;transform:none}}
