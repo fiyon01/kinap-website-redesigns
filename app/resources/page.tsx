@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const groups = [
   { title: "Admissions & academics", intro: "Programme discovery, applications and academic records.", items: [
     {name:"Course catalogue",detail:"Browse the current programme list, levels and course details.",href:"/courses",icon:BookOpen},
-    {name:"Online application",detail:"Complete the official KINAP application form.",href:"/apply",icon:GraduationCap},
+    {name:"Application preview",detail:"Preview the redesigned application journey before completing the official submission.",href:"/apply",icon:GraduationCap},
     {name:"Admissions portal",detail:"Application tracking and admission letters.",href:"https://admissions.kiambupoly.ac.ke/",icon:FileDown},
     {name:"Registrar's office",detail:"Admissions, examinations, student records and certification.",href:"https://kiambupoly.ac.ke/Registrar",icon:Building2},
     {name:"Fees & payment guidance",detail:"Access current published fee structures and payment instructions.",href:"https://kiambupoly.ac.ke/downloads",icon:CreditCard},
